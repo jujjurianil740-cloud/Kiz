@@ -51,3 +51,5 @@ into `scopeCategory` / `scopeStatus` (D-041), persons are merged with all spelli
 - Preview each transformation in the CDF Transformations UI once before scheduling.
 - Scopes are keyed on the Excel row number until the Smartsheet row ID is exported (D-044).
 - 114 documents get no P1 / C1 revisions because their source values are `#NO MATCH`.
+
+- https://docs.cdf-bootcamp.cogniteapp.com/content/data_modeling/transformations/#transformations
